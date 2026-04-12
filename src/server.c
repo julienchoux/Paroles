@@ -26,6 +26,7 @@ void handle_client(int sock_client) {
 void * handle_client_point(void *arg) {
     int *sock_client = (int *) arg;
     handle_client(*sock_client);
+    return NULL;
 }
 
 int main() {
